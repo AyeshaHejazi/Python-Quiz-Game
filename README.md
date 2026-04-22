@@ -19,59 +19,8 @@ A simple quiz application built with Python. Contains 3 versions showing how cod
 3. Open terminal/command prompt in the project folder
 4. Run any version:
 
-```bash
-python versions/quiz_v1_basic.py
-python versions/quiz_v2_multiple_choice.py
-python versions/quiz_v3_enhanced.py
-_________________________________________________
-Sample Gameplay
-Enter your name: John
-
-Question 1: What is the capital of France?
-A. London
-B. Berlin
-C. Paris
-D. Madrid
-
-Your choice: C
-✅ CORRECT!
-Score: 1/1
-What You Learn
-Variables and data types
-
-User input and output
-
-If/else conditions
-
-Loops (for, while)
-
-Lists and tuples
-
-Error handling
-
-Customize It
-Add your own questions by editing the questions list
-
-Change the number of options
-
-Add more features like timers or hints
-
-Requirements
-Python 3.6 or higher
-
-No extra libraries needed
-
-
-
-python
-quiz-app
-beginner-project
-learning-python
-command-line-game
-multiple-choice
-python-beginners
-
-text
-
----
-
+| Version | Description |
+|---------|-------------|
+| **v1** | Basic Q&A with score tracking. Covers variables, input/output, if/else. |
+| **v2** | Multiple choice with A/B/C/D. Introduces lists, loops, and validation. |
+| **v3** | Enhanced with player name, progress bar, wrong answer review, and replay. |
